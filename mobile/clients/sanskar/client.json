@@ -1,0 +1,20 @@
+{
+  "key": "sanskar",
+  "name": "Sanskar ERP",
+  "slug": "sanskar-erp",
+  "scheme": "sanskarerp",
+  "androidPackage": "com.sanskartechnolab.erp",
+  "iosBundleId": "com.sanskartechnolab.erp",
+  "primaryColor": "#1E0D4B",
+  "primaryColorDark": "#4B3A8F",
+  "splashBackground": "#FFFFFF",
+  "splashBackgroundDark": "#0A1220",
+  "icon": "./assets/images/icon.png",
+  "adaptiveIconForeground": "./assets/images/android-icon-foreground.png",
+  "adaptiveIconBackground": "./assets/images/android-icon-background.png",
+  "adaptiveIconMonochrome": "./assets/images/android-icon-monochrome.png",
+  "splashImage": "./assets/images/brand-logo.png",
+  "lockedServerUrl": null,
+  "splashImageDark": "./assets/images/brand-logo-dark.png",
+  "splashImageWidth": 200
+}

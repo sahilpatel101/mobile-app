@@ -1,0 +1,175 @@
+{
+ "actions": [],
+ "creation": "2026-11-25 16:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "app_section",
+  "app_title",
+  "primary_color",
+  "column_break_app",
+  "logo",
+  "min_app_version",
+  "privacy_policy_url",
+  "oauth_section",
+  "oauth_client",
+  "skip_authorization",
+  "column_break_oauth",
+  "redirect_uris",
+  "modules_section",
+  "enable_customers",
+  "enable_items",
+  "column_break_modules",
+  "enable_sales_orders",
+  "enable_payments",
+  "enable_hr",
+  "enable_beat_plan"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "description": "When disabled, the mobile app refuses to sign in to this site.",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enable Mobile App"
+  },
+  {
+   "fieldname": "app_section",
+   "fieldtype": "Section Break",
+   "label": "Branding & Version"
+  },
+  {
+   "description": "Shown on the sign-in screen. Defaults to the build's app name.",
+   "fieldname": "app_title",
+   "fieldtype": "Data",
+   "label": "App Title"
+  },
+  {
+   "fieldname": "primary_color",
+   "fieldtype": "Color",
+   "label": "Primary Color"
+  },
+  {
+   "fieldname": "column_break_app",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "logo",
+   "fieldtype": "Attach Image",
+   "label": "Logo"
+  },
+  {
+   "description": "Older app versions are asked to update before signing in, e.g. 1.2.0",
+   "fieldname": "min_app_version",
+   "fieldtype": "Data",
+   "label": "Minimum App Version"
+  },
+  {
+   "description": "Public https URL. Linked inside the app and required by both app stores.",
+   "fieldname": "privacy_policy_url",
+   "fieldtype": "Data",
+   "label": "Privacy Policy URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "oauth_section",
+   "fieldtype": "Section Break",
+   "label": "OAuth (Authorization Code + PKCE)"
+  },
+  {
+   "description": "Created automatically. Public client: PKCE is required, no client secret is used.",
+   "fieldname": "oauth_client",
+   "fieldtype": "Link",
+   "label": "OAuth Client",
+   "options": "OAuth Client",
+   "read_only": 1
+  },
+  {
+   "default": "1",
+   "description": "First-party app: skip the 'Allow access' consent screen after login.",
+   "fieldname": "skip_authorization",
+   "fieldtype": "Check",
+   "label": "Skip Consent Screen"
+  },
+  {
+   "fieldname": "column_break_oauth",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "sanskarerp://oauth/callback\nsanskarerp-preview://oauth/callback\nsanskarerp-dev://oauth/callback",
+   "description": "One per line. Must exactly match the app's redirect URI (scheme://oauth/callback).",
+   "fieldname": "redirect_uris",
+   "fieldtype": "Small Text",
+   "label": "Redirect URIs",
+   "reqd": 1
+  },
+  {
+   "fieldname": "modules_section",
+   "fieldtype": "Section Break",
+   "label": "Modules",
+   "description": "Modules are additionally limited by each user's DocType permissions."
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_customers",
+   "fieldtype": "Check",
+   "label": "Customers"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_items",
+   "fieldtype": "Check",
+   "label": "Items"
+  },
+  {
+   "fieldname": "column_break_modules",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_sales_orders",
+   "fieldtype": "Check",
+   "label": "Sales Orders"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_payments",
+   "fieldtype": "Check",
+   "label": "Payments (Payment Entry)"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_hr",
+   "fieldtype": "Check",
+   "label": "HR self-service (needs HRMS)",
+   "description": "Attendance, Leave Application, Expense Claim"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_beat_plan",
+   "fieldtype": "Check",
+   "label": "Beat Plan"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-11-30 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ERP Mobile API",
+ "name": "Mobile App Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
